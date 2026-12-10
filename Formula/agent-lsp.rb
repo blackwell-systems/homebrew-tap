@@ -5,21 +5,21 @@
 class AgentLsp < Formula
   desc "MCP server exposing 66 language server protocol tools to AI agents"
   homepage "https://github.com/blackwell-systems/agent-lsp"
-  version "0.25.0"
+  version "0.26.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.25.0/agent-lsp_darwin_amd64.tar.gz"
-      sha256 "67fb01eca2a788f20203551c4f434b02539433f8ad0d0b1e7294cb42996d9333"
+      url "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.26.0/agent-lsp_darwin_amd64.tar.gz"
+      sha256 "01e206575e56dc956c515b014df41708df832fbbf3edcf924d54749b781c00d0"
 
       define_method(:install) do
         bin.install "agent-lsp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.25.0/agent-lsp_darwin_arm64.tar.gz"
-      sha256 "368f061d3667ec2fef7be59397dec7fa45d23870320aee264054120a9fe9fc8b"
+      url "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.26.0/agent-lsp_darwin_arm64.tar.gz"
+      sha256 "4113979dbd606609392b9decac14a970aa7c68d3959bf78c4a99adce87faf198"
 
       define_method(:install) do
         bin.install "agent-lsp"
@@ -29,15 +29,15 @@ class AgentLsp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.25.0/agent-lsp_linux_amd64.tar.gz"
-      sha256 "6f29a2b6d958979f1e72f390832b54d755cf363dc3d425ba83a69a34f521dc8a"
+      url "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.26.0/agent-lsp_linux_amd64.tar.gz"
+      sha256 "11ab2cef232c0a1fc31263f16a795022eee8a1bb896969aef819dd90696e9448"
       define_method(:install) do
         bin.install "agent-lsp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.25.0/agent-lsp_linux_arm64.tar.gz"
-      sha256 "9804dde03c67777fedc7ab306709069411e850a68aa08e16c9bfd3a2ea9b456b"
+      url "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.26.0/agent-lsp_linux_arm64.tar.gz"
+      sha256 "3f306031842d5d1a09249c6b9de7170255a19bad6bb77eaf6a3f2b160569f951"
       define_method(:install) do
         bin.install "agent-lsp"
       end
